@@ -33,8 +33,9 @@ title: Awards 🥇
 
 <br>
 
-- KAIST 2026 **International Cooperation Award**
-- KAIST 2025 **Special Reserach Award**
+- KAIST 2026 **Global Research Cooperation Award**
+- KAIST 2025 **International Cooperation Award**
+- KAIST 2024 **Special Reserach Award**
 - KAIST 2023 **Global Research Cooperation Award** Excellence Prize
 - KAIST 2020 Technology Innovation Award **공과대학 2020 기술혁신 우수상**
 - KAIST College of Enginnering 2022 **Breakthroughs Readers' Choice Award**
